@@ -1,0 +1,27 @@
+echo "# Profielwerkstuk-onderzoek" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/tirzabakker708-ai/Profielwerkstuk-onderzoek.git
+git push -u origin main
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="refresh" content="0;url=about:blank">
+  <script>
+    const formA = "https://docs.google.com/forms/d/1RlAcIq6Ap47wBMToo18JlqRHcs5ALvrHg9vusCrB7js/edit";
+    const formB = "https://docs.google.com/forms/d/1i83-9m5NSNK3adv015qFoU-8tl4hgQJOVjs1-1sR4MY/edit";
+
+    if (Math.random() < 0.5) {
+      window.location.href = formA;
+    } else {
+      window.location.href = formB;
+    }
+  </script>
+</head>
+<body>
+  Je wordt doorgestuurd…
+</body>
+</html>
